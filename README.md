@@ -48,9 +48,9 @@ To publish this site from the repository root:
 
 The private source code remains in the separate `KelvinTerm-source` repository.
 
-## Windows 0.5.7
+## Windows 0.5.8
 
-Install with the [Windows x64 installer](https://github.com/hydakyo/KelvinTerm/releases/download/windows-v0.5.7/KelvinTerm-Setup-x64.exe). The installer is unsigned and Windows may show a publisher warning. [Release notes and checksums](https://github.com/hydakyo/KelvinTerm/releases/tag/windows-v0.5.7).
+Install with the [Windows x64 installer](https://github.com/hydakyo/KelvinTerm/releases/download/windows-v0.5.8/KelvinTerm-Setup-x64.exe). The installer is unsigned and Windows may show a publisher warning. [Release notes and checksums](https://github.com/hydakyo/KelvinTerm/releases/tag/windows-v0.5.8).
 
 ## macOS 0.4.22
 

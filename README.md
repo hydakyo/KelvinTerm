@@ -52,9 +52,9 @@ The private source code remains in the separate `KelvinTerm-source` repository.
 
 Install with the [Windows x64 installer](https://github.com/hydakyo/KelvinTerm/releases/download/windows-v0.5.7/KelvinTerm-Setup-x64.exe). The installer is unsigned and Windows may show a publisher warning. [Release notes and checksums](https://github.com/hydakyo/KelvinTerm/releases/tag/windows-v0.5.7).
 
-## macOS 0.4.21
+## macOS 0.4.22
 
-Copy KelvinTerm into Applications from the [macOS disk image](https://github.com/hydakyo/KelvinTerm/releases/download/v0.4.21/KelvinTerm.dmg). The app is signed with Apple Development and has no Apple notarization. [Release notes and checksum](https://github.com/hydakyo/KelvinTerm/releases/tag/v0.4.21).
+Copy KelvinTerm into Applications from the [macOS disk image](https://github.com/hydakyo/KelvinTerm/releases/download/v0.4.22/KelvinTerm.dmg). The app is signed with Apple Development and has no Apple notarization. [Release notes and checksum](https://github.com/hydakyo/KelvinTerm/releases/tag/v0.4.22).
 
 ## In-app updates
 

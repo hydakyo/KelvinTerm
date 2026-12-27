@@ -1,8 +1,8 @@
-version: "0.5.8"
+version: "0.5.9"
 files:
-  - url: "https://github.com/hydakyo/KelvinTerm/releases/download/windows-v0.5.8/KelvinTerm-Setup-x64.exe"
-    sha512: "3NC/swLqTIxZ/ppxieYHw3aGi4sou+nFc2WWA5uMQVo4xaoZE/qAufqL4A+0aVwSgGfHkXlBF8VBQQrAmZqbbA=="
-    size: 116961817
-path: "https://github.com/hydakyo/KelvinTerm/releases/download/windows-v0.5.8/KelvinTerm-Setup-x64.exe"
-sha512: "3NC/swLqTIxZ/ppxieYHw3aGi4sou+nFc2WWA5uMQVo4xaoZE/qAufqL4A+0aVwSgGfHkXlBF8VBQQrAmZqbbA=="
-releaseDate: "2026-12-12T17:33:14.149248+00:00"
+  - url: "https://github.com/hydakyo/KelvinTerm/releases/download/windows-v0.5.9/KelvinTerm-Setup-x64.exe"
+    sha512: "MBeq0QPbC1ZwNHEdLc+kNKVuv3crq5+YblnWlJMCsSTKaL53xqEGZBTbwLwXvYyxbYC3756UWNlXjZNPzcIn8Q=="
+    size: 126940639
+path: "https://github.com/hydakyo/KelvinTerm/releases/download/windows-v0.5.9/KelvinTerm-Setup-x64.exe"
+sha512: "MBeq0QPbC1ZwNHEdLc+kNKVuv3crq5+YblnWlJMCsSTKaL53xqEGZBTbwLwXvYyxbYC3756UWNlXjZNPzcIn8Q=="
+releaseDate: "2026-12-27T07:46:49.158626+00:00"

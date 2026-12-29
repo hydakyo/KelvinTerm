@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>KelvinTerm for macOS</title><item><title>KelvinTerm 0.4.29</title><pubDate>Mon, 28 Dec 2026 17:40:54 +0000</pubDate><sparkle:version>4029</sparkle:version><sparkle:shortVersionString>0.4.29</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/hydakyo/KelvinTerm/releases/download/v0.4.29/KelvinTerm.dmg" length="4775201" type="application/x-apple-diskimage" sparkle:edSignature="8v9x2tD14t+rxKQCOO6ewmIccZyK+IRww/GmRcYd0Ms24x9U/wD8T1/F898xb35WV9xPAGDIWBpWxpTLTIoiCQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: S34J/uBSYuMv3K1PRybggZBWhR0a0UycNONCr4sKnjssbH45seYNLfr+n4n9Q+eAE74gZV4/lJxYege/kIcDAw==
-length: 973
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>KelvinTerm for macOS</title><item><title>KelvinTerm 0.5.0</title><pubDate>Tue, 29 Dec 2026 19:41:15 +0000</pubDate><sparkle:version>5000</sparkle:version><sparkle:shortVersionString>0.5.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/hydakyo/KelvinTerm/releases/download/v0.5.0/KelvinTerm.dmg" length="6341432" type="application/x-apple-diskimage" sparkle:edSignature="NqyfS9+ea7shSNupFgOMJhTt0GTbgyGS0MR5JmTKxz1BFb75iMuibv3CJmd9iNTuTO27Si/CgOImzu7RTCJiDQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: RUb5OX19j+87ngYhk5C0fcocaq8Z2IWbrCjBGS7a33tAIbc4xGW/k4LFr/4Rzd8rfjU3zjMrx0LQRsrh0CDsBg==
+length: 970
 -->
